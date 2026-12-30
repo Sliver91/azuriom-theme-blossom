@@ -2,7 +2,7 @@
 
 **A theme for [Azuriom](https://azuriom.com)** · Limeris.fr by Sliver91 · [Discord](https://discord.gg/4kV8pgC3Ck) · [limeris.fr](https://limeris.fr)
 
-> **Coming soon on the Azuriom Market.** This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Get it on the Azuriom Market](https://market.azuriom.com/resources/285)** · €4.99. This repository is a showcase only: it contains no code and no download. Follow the news on [Discord](https://discord.gg/4kV8pgC3Ck).
 
 ![Blossom](docs/cover.jpg)
 
@@ -61,7 +61,7 @@ Blossom is a calm village under cherry trees. Your menu hangs from a wooden gate
 
 # Français
 
-> **Prochainement sur le Market Azuriom.** Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
+> **[Le télécharger sur le Market Azuriom](https://market.azuriom.com/resources/285)** · 4,99 €. Ce dépôt sert uniquement de vitrine : il ne contient ni code ni téléchargement. Suivez les nouveautés sur [Discord](https://discord.gg/4kV8pgC3Ck).
 
 Blossom est un village paisible sous les cerisiers. Votre menu est suspendu à un portique en bois, le nom de votre serveur est peint sur un rouleau de papier, et des pétales traversent la page et se posent sur les cartes.
 
