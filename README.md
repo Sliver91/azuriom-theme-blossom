@@ -6,6 +6,8 @@
 
 ![Blossom](docs/cover.jpg)
 
+![Blossom, animated preview](docs/animation.webp)
+
 [Français plus bas](#français)
 
 Blossom is a calm village under cherry trees. Your menu hangs from a wooden gate, your server name is painted on a paper scroll, and petals drift across the page and rest on the cards.
@@ -51,6 +53,10 @@ Blossom is a calm village under cherry trees. Your menu hangs from a wooden gate
 | ![Settings with live preview](docs/settings.jpg) **Settings with live preview** | ![On phones](docs/phone.jpg) **On phones** |
 | ![Four seasons](docs/seasons.jpg) **Four seasons** | ![Six palettes](docs/palettes.jpg) **Six palettes** |
 
+## Rights
+
+**Copyright © 2026 Sliver91 - Limeris. All rights reserved.** See [LICENSE](LICENSE).
+
 ---
 
 # Français
@@ -89,6 +95,10 @@ Blossom est un village paisible sous les cerisiers. Votre menu est suspendu à u
 - Anglais et français, tout se modifie depuis l'administration, sans coder
 - Seuls l'accueil, la mise en page et les éléments sont remplacés ; toutes les autres pages sont habillées en CSS
 - Les polices, les images et les scripts sont inclus dans le thème
+
+## Droits
+
+**Copyright © 2026 Sliver91 - Limeris. Tous droits réservés.** Voir [LICENSE](LICENSE).
 
 ---
 
